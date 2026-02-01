@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Maven / Java
+/target/
+**/target/
+.mvn/wrapper/dists/
+*.log
+*.class
+/.idea/
+.vscode/
+*.iml
+
+# Spring Boot
+/spring-boot-app.log
+
+# Docker
+docker-compose.override.yml
+
+# local env
+.env
